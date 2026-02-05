@@ -1,0 +1,17 @@
+name: GitHub Actions Demo # Name of the workflow
+run-name: ${{ github.actor }} is testing out GitHub Actions 🚀 # Custom name for workflow runs
+
+on: [push] # Event that triggers the workflow (a push to any branch)
+
+jobs:
+  explore-github-actions: # Job ID
+    runs-on: ubuntu-latest # The type of runner (virtual machine) to use
+    steps:
+      - name: Check out repository code # Name of the step
+        uses: actions/checkout@v4 # Action that checks out your repository code
+      - name: Run a one-line script # Name of the step
+        run: echo "🎉 Hello, world! This job was triggered by a ${{ github.event_name }} event." # Command to run
+      - name: List files in the repository # Name of the step
+        run: | # Run a multi-line script
+          ls -F
+      - run: echo "🍏 This job's status is ${{ job.status }}." # Command using a GitHub context variable
