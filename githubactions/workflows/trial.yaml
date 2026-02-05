@@ -1,4 +1,4 @@
-name: GitHub Actions Demo # Name of the workflow
+name: GitHub Actions Demo # Name of the workflow1
 run-name: ${{ github.actor }} is testing out GitHub Actions 🚀 # Custom name for workflow runs
 
 on: [push] # Event that triggers the workflow (a push to any branch)
